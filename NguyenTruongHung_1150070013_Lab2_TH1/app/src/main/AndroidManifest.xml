@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.nguyentruonghung_1150070013_lab2_th1">
+
+    <!-- (Chỉ cần khi bạn làm bài 3 gọi điện) -->
+    <!-- <uses-permission android:name="android.permission.CALL_PHONE"/> -->
+    <!-- <uses-feature android:name="android.hardware.telephony" android:required="false"/> -->
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lab2UI">
+
+        <!-- MainActivity là điểm vào app -->
+        <activity
+            android:name=".lab2ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Splash nằm trong sub-package lab2ui -->
+        <activity
+            android:name=".lab2ui.M000ActSplash"
+            android:noHistory="true"
+            android:exported="false"
+            android:theme="@style/Full_Screen"/>
+    </application>
+</manifest>

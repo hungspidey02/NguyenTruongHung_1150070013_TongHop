@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab2UI</string>
+    <string name="txt_loading">Loading...</string>
+    <string name="profile_name">Ali Connors</string>
+    <string name="profile_phone1">(650) 555-1234</string>
+    <string name="profile_phone2">(323) 555-6789</string>
+    <string name="profile_mobile">Mobile</string>
+    <string name="profile_email">aliconnors@example.com</string>
+</resources>

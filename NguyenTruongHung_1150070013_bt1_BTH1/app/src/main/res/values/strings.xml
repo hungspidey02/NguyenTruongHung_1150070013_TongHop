@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Máy tính và Camera</string>
+    <string name="result">Kết quả</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="multiply">*</string>
+    <string name="divide">/</string>
+    <string name="modulo">%</string>
+    <string name="camera">Chụp ảnh</string>
+</resources>
